@@ -1,0 +1,19 @@
+# Copia questo file in application.yaml e imposta le variabili d'ambiente indicate.
+# Usa un database MySQL dedicato alla demo con le tabelle già create.
+spring:
+  application:
+    name: spring-boot-testing-demo
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/spring_boot_testing_db}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+admin:
+  password: ${DEMO_ADMIN_PASSWORD}
+
+user:
+  password: ${DEMO_USER_PASSWORD}
